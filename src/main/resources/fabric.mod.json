@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "strength_arsenal",
+  "version": "1.0.0",
+  "name": "Strength Arsenal",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.enderdevelopment.strengtharsenal.StrengthArsenalMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
